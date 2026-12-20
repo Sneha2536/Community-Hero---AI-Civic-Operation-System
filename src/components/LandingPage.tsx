@@ -92,7 +92,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
 
     try {
       if (isSignUp) {
-        const res = await fetch("/api/auth/signup", {
+        const res = await fetch("https://community-hero-ai-civic-operation-system.onrender.com/api/auth/signup", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
@@ -108,7 +108,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
           setErrorMsg(data.error || "Signup failed. Please try again.");
         }
       } else {
-        const res = await fetch("/api/auth/login", {
+        const res = await fetch("https://community-hero-ai-civic-operation-system.onrender.com/api/auth/login", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({

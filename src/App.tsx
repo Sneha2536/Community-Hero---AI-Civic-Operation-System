@@ -119,7 +119,7 @@ export default function App() {
         setIssues(issuesData);
       } else {
         // Seed from Server
-        const issuesRes = await fetch("/api/issues");
+        const issuesRes = await fetch("https://community-hero-ai-civic-operation-system.onrender.com/api/issues");
         if (issuesRes.ok) {
           issuesData = await issuesRes.json();
           setIssues(issuesData);
@@ -150,7 +150,7 @@ export default function App() {
         setLeaderboard(leaderboardData);
       } else {
         // Seed from Server
-        const lRes = await fetch("/api/leaderboard");
+        const lRes = await fetch("https://community-hero-ai-civic-operation-system.onrender.com/api/leaderboard");
         if (lRes.ok) {
           leaderboardData = await lRes.json();
           setLeaderboard(leaderboardData);
@@ -167,13 +167,13 @@ export default function App() {
         }
       }
 
-      const analyticsRes = await fetch("/api/analytics");
+      const analyticsRes = await fetch("https://community-hero-ai-civic-operation-system.onrender.com/api/analytics");
       if (analyticsRes.ok) {
         const aData = await analyticsRes.json();
         setHealthScore(aData.overallHealthScore);
       }
 
-      const pRes = await fetch("/api/analytics/predictions");
+      const pRes = await fetch("https://community-hero-ai-civic-operation-system.onrender.com/api/analytics/predictions");
       if (pRes.ok) {
         const pData = await pRes.json();
         setPredictions(pData.predictions || []);

@@ -99,7 +99,7 @@ export const ReportIssueForm: React.FC<ReportIssueFormProps> = ({
     if (!text.trim() || text.startsWith("Listening...")) return;
     setIsVoiceProcessing(true);
     try {
-      const res = await fetch("/api/issues/parse-voice", {
+      const res = await fetch("https://community-hero-ai-civic-operation-system.onrender.com/api/issues/parse-voice", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ transcript: text })
@@ -264,7 +264,7 @@ export const ReportIssueForm: React.FC<ReportIssueFormProps> = ({
 
     try {
       // POST payload back to server analytical pipeline!
-      const res = await fetch("/api/issues/analyze", {
+      const res = await fetch("https://community-hero-ai-civic-operation-system.onrender.com/api/issues/analyze", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

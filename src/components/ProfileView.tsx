@@ -30,7 +30,7 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
     setIsGenerating(true);
     setMemoLog("");
     try {
-      const res = await fetch("/api/weekly-report", {
+      const res = await fetch("https://community-hero-ai-civic-operation-system.onrender.com/api/weekly-report", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email: userEmail })
