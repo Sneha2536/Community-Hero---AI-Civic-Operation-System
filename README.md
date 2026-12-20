@@ -94,24 +94,29 @@ Community Hero transforms issue reporting into an AI-driven workflow where:
 
 ## ☁️ Deployment
 
-The application is deployed on **Google Cloud Run** using **Google AI Studio**, ensuring secure, scalable, and publicly accessible hosting for evaluation.
+The application is deployed using **Vercel** for frontend hosting and **Render** for backend services, providing publicly accessible hosting for demonstration and evaluation.
 
 ## 🔗 Links
 
 🌐 **Live Demo**
-**Google Cloud Deployment:**  
-https://community-hero-907814144646.us-west1.run.app
+
+**Frontend (Vercel):**  
+https://community-hero-ai-civic-operation-s-silk.vercel.app/
+
+**Backend (Render):**  
+https://community-hero-ai-civic-operation-system.onrender.com
 
 💻 **Source Code**
+
 **GitHub Repository:**  
 https://github.com/Sneha2536/Community-Hero---AI-Civic-Operation-System
 
 📄 **Project Documentation**
-https://docs.google.com/document/d/1esGw2PDNCNMVslfzMZrK8VL6HxexxjHW8zEMFqC21j4/edit?usp=sharing
-👩‍💻 Developed by
-Sneha 
 
----
+https://docs.google.com/document/d/1esGw2PDNCNMVslfzMZrK8VL6HxexxjHW8zEMFqC21j4/edit?usp=sharing
+
+👩‍💻 **Developed by**  
+Sneha
 
 ## 🏁 Issue Workflow
 
